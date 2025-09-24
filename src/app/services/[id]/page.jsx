@@ -5,7 +5,7 @@ import React from "react";
 
 export default async function ServiceDetailsPage({ params }) {
   const { id } = params;
-  const res = await fetch(`http://localhost:3000/api/service/${id}`, {
+  const res = await fetch(`https://nextjs-shoppy-mauve.vercel.app/api/service/${id}`, {
     cache: "no-store",
   });
   const data = await res.json();
